@@ -1,4 +1,4 @@
-# Drone-Cable Manipulation Dataset
+# Drone-Cable Dataset
 
 Cartesian state dataset for quadrotor-cable identification (Lagrangian dynamics).
 
